@@ -3,11 +3,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=240&section=header&text=Chetan%20Singh%20Sisodiya&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=JAVA%20BACKEND%20DEVELOPER&descAlignY=55&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=240&section=header&text=Chetan%20Singh%20Sisodiya&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=JAVA%20FULL%20STACK%20DEVELOPER&descAlignY=55&descSize=16"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Engineering+the+Invisible.;Building+Systems+That+Scale.;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Less+Complexity.+More+Reliability."/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Building+Reliable+Software.;Java+%2F+Spring+Boot+%2F+Microservices;From+Architecture+to+Implementation.;Engineering+Beyond+the+Interface."/>
 
 <br/>
 
@@ -20,42 +18,34 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-00D9FF?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/STATUS-BUILDING_%26_LEARNING-00D9FF?style=flat-square&labelColor=0D1117"/>
-
 </div>
 
 <!-- ==================== ABOUT ==================== -->
 
-<br/>
-
 ## `01` — Behind the Code
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img src="https://img.shields.io/badge/GET-%2Fapi%2Fportfolio-161B22?style=flat-square&labelColor=238636"/>
+<img src="https://img.shields.io/badge/200-OK-238636?style=flat-square"/>
 
-```bash
-$ whoami
-> Chetan Singh Sisodiya
-
-$ role
-> Java Backend Developer
-
-$ interests
-> Backend Engineering
-> Distributed Systems
-> Software Architecture
-
-$ mission
-> Engineer. Optimize. Scale.
+```json
+{
+  "name": "Chetan Singh Sisodiya",
+  "role": "Java Full Stack Developer",
+  "location": "India",
+  "available": true,
+  "specialization": "Backend Engineering",
+  "interests": [
+    "Software Architecture",
+    "Distributed Systems",
+    "Scalable Applications"
+  ],
+  "status": "Building & Learning"
+}
 ```
 
-I build the systems behind the interface —
-the APIs, business logic, databases and
-architecture that make applications work.
-
-**Curious by nature. Engineer by choice.**
-
-<br clear="all"/>
+I enjoy building software from the ground up — 
+from designing APIs and databases to developing 
+reliable backend systems and modern web applications.
 
 <br/>
 
@@ -65,27 +55,34 @@ architecture that make applications work.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="45" alt="Java"/>
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="42"/>
 
-`Java` · `SQL`
+Java · SQL
 
-**Backend & Frameworks**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" height="45" alt="Spring and Hibernate"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,kafka&theme=dark" height="42"/>
 
-`Spring Boot` · `Spring MVC` · `Spring Security` · `Hibernate` · `JPA`
+Spring Boot · Spring Security · Spring MVC · Hibernate · Kafka  
+REST APIs · Microservices · JPA
 
-**Database**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="45" alt="MySQL"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs&theme=dark" height="42"/>
 
-`MySQL`
+React · Next.js
 
-**Tools & Environment**
+**Databases**
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode&theme=dark" height="45" alt="Development tools"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" height="42"/>
 
-`Git` · `GitHub` · `Maven` · `Postman` · `IntelliJ IDEA` · `VS Code`
+MySQL · PostgreSQL
+
+**Infrastructure & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,maven,postman,idea,vscode&theme=dark" height="42"/>
+
+Docker · Git · GitHub · Maven · Postman · IntelliJ IDEA · VS Code
 
 <br/>
 
@@ -93,31 +90,29 @@ architecture that make applications work.
 
 ## `03` — Engineering Focus
 
-**Backend Development**  
-Building reliable REST APIs, business logic and maintainable applications with Java and Spring Boot.
+**Backend Engineering**  
+RESTful services, business logic and application architecture.
 
-**Software Architecture**  
-Exploring microservices, distributed systems and clean architectural patterns.
+**Full Stack Development**  
+Connecting modern web interfaces with reliable backend systems.
 
-**Database & Security**  
-Working with relational databases, persistence layers and secure application development.
+**Distributed Architecture**  
+Exploring microservices, event-driven communication and scalable systems.
 
 <br/>
 
 ```mermaid
 flowchart LR
-    A[Client] --> B[API]
-    B --> C[Service]
-    C --> D[(Database)]
+    A["Client"] --> B["REST API"]
+    B --> C["Spring Boot"]
+    C --> D[("Database")]
+    C <--> E["Kafka"]
+    E <--> F["Microservices"]
 
     classDef default fill:#0D1117,stroke:#30363D,color:#C9D1D9;
     classDef accent fill:#0D1117,stroke:#00D9FF,color:#00D9FF;
-    class C accent;
+    class C,E accent;
 ```
-
-<div align="center">
-<sub>DESIGN WITH INTENT. BUILD WITH PRECISION.</sub>
-</div>
 
 <br/>
 
@@ -125,10 +120,10 @@ flowchart LR
 
 ## `04` — Currently Exploring
 
-- **Microservices** — Service architecture and communication.
-- **Distributed Systems** — Reliability and scalability.
-- **System Design** — High-level and low-level architecture.
-- **Data Structures & Algorithms** — Problem-solving and optimization.
+- Microservices & Event-Driven Architecture
+- Distributed Systems & Scalability
+- High-Level & Low-Level System Design
+- Data Structures & Algorithms
 
 <br/>
 
@@ -138,10 +133,7 @@ flowchart LR
 
 <div align="center">
 
-<br/>
-
-Interested in backend engineering, software architecture  
-and building meaningful technology.
+Open to technical discussions, collaboration and development opportunities.
 
 <br/>
 
@@ -154,7 +146,7 @@ and building meaningful technology.
 
 <br/><br/>
 
-<sub>ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.</sub>
+<sub>DESIGNED WITH INTENT. BUILT WITH PURPOSE.</sub>
 
 <br/><br/>
 
