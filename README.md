@@ -1,255 +1,200 @@
 
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=230&section=header&text=Chetan%20Singh%20Sisodiya&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Engineer%20%2F%20Java%20Developer&descSize=17&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=240&section=header&text=Chetan%20Singh%20Sisodiya&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=JAVA%20BACKEND%20DEVELOPER&descAlignY=55&descSize=16"/>
 
-<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; BACKEND SYSTEMS &nbsp; / &nbsp; ARCHITECTURE</sub>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Engineering+the+Invisible.;Building+Systems+That+Scale.;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Less+Complexity.+More+Reliability."/>
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/></a>
+<a href="mailto:chetan@is-a.software"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/></a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:chetan@is-a.software">Email</a>
+<img src="https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-00D9FF?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING_%26_LEARNING-00D9FF?style=flat-square&labelColor=0D1117"/>
 
 </div>
 
-<br/>
-
-## Engineering the systems behind the experience.
-
-I'm **Chetan**, a Java Backend Developer interested in the intersection of software engineering, distributed systems and scalable architecture.
-
-I work with Java and the Spring ecosystem to build backend applications with a focus on reliability, maintainability and thoughtful design.
-
-Currently exploring how software evolves from individual services into well-designed, distributed systems.
+<!-- ==================== ABOUT ==================== -->
 
 <br/>
 
----
+## `01` — Behind the Code
+
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+```bash
+$ whoami
+> Chetan Singh Sisodiya
+
+$ role
+> Java Backend Developer
+
+$ interests
+> Backend Engineering
+> Distributed Systems
+> Software Architecture
+
+$ mission
+> Engineer. Optimize. Scale.
+```
+
+I build the systems behind the interface — 
+the APIs, business logic, databases and 
+architecture that make applications work.
+
+**Curious by nature. Engineer by choice.**
+
+<br clear="all"/>
 
 <br/>
 
-<sub>01 &nbsp; / &nbsp; EXPERTISE</sub>
+<!-- ==================== TECH STACK ==================== -->
 
-## My technical workspace
+## `02` — Tech Stack
 
-<table width="100%">
-<tr>
-<td width="32%" valign="middle">
-
-<strong>Languages</strong>
-
-</td>
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=java&theme=dark" height="40"/>
-
-Java &nbsp;·&nbsp; SQL
-
-</td>
-</tr>
-<tr>
-<td valign="middle">
-
-<strong>Backend</strong>
-
-</td>
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" height="40"/>
-
-Spring Boot &nbsp;·&nbsp; Spring MVC &nbsp;·&nbsp; Spring Security &nbsp;·&nbsp; JPA
-
-</td>
-</tr>
-<tr>
-<td valign="middle">
-
-<strong>Persistence</strong>
-
-</td>
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40"/>
-
-MySQL &nbsp;·&nbsp; Relational Databases
-
-</td>
-</tr>
-<tr>
-<td valign="middle">
-
-<strong>Developer Tools</strong>
-
-</td>
-<td valign="middle">
-
-<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode&theme=dark" height="40"/>
-
-</td>
-</tr>
-</table>
+<div align="center">
 
 <br/>
 
----
+<sub><b>LANGUAGES & BACKEND</b></sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql&theme=dark" />
 
 <br/>
 
-<sub>02 &nbsp; / &nbsp; ENGINEERING</sub>
+<sub>Java · Spring Boot · Hibernate · MySQL</sub>
 
-## What I build
+<br/><br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<sub><b>TOOLS & ENVIRONMENT</b></sub>
 
-<sub>01 / APPLICATIONS</sub>
+<br/><br/>
 
-### Backend Systems
-
-Structured, maintainable backend applications built with Java and Spring Boot.
-
-`Business Logic` `REST APIs` `Validation`
-
-</td>
-<td width="50%" valign="top">
-
-<sub>02 / ARCHITECTURE</sub>
-
-### Microservices
-
-Exploring independently deployable services, modular architecture and service communication.
-
-`Service Design` `Modularity` `Integration`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>03 / PERSISTENCE</sub>
-
-### Data & Storage
-
-Relational data modeling, object-relational mapping and application persistence.
-
-`MySQL` `Hibernate` `Spring Data JPA`
-
-</td>
-<td width="50%" valign="top">
-
-<sub>04 / SECURITY</sub>
-
-### Secure Applications
-
-Building an understanding of authentication, authorization and secure API design.
-
-`Spring Security` `Access Control`
-
-</td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode&theme=dark"/>
 
 <br/>
 
----
+<sub>Git · GitHub · Maven · Postman · IntelliJ IDEA · VS Code</sub>
+
+<br/><br/>
+
+<sub><b>BACKEND TECHNOLOGIES</b></sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/REST_APIs-161B22?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microservices-161B22?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/Spring_MVC-161B22?style=flat-square&logo=spring&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/JPA-161B22?style=flat-square&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=white"/>
+
+<br/><br/>
+
+</div>
+
+<!-- ==================== ENGINEERING ==================== -->
+
+## `03` — Engineering Focus
 
 <br/>
 
-<sub>03 &nbsp; / &nbsp; ARCHITECTURE</sub>
+**Backend Development**  
+Building reliable REST APIs, business logic and maintainable applications with Java and Spring Boot.
 
-## From an idea to a system.
+**Software Architecture**  
+Exploring microservices, distributed systems and clean architectural patterns.
 
-A simplified view of the layered backend architecture I work with.
+**Database & Security**  
+Working with relational databases, persistence layers and secure application development.
+
+<br/>
+
+<div align="center">
 
 ```mermaid
-%%{init: {"theme": "neutral", "themeVariables": {"fontFamily": "monospace", "fontSize": "12px"}}}%%
 flowchart LR
-    A["Client"] --> B["API Layer"]
-    B --> C["Service Layer"]
-    C --> D["Data Layer"]
-    D --> E[("Database")]
+    A[Client] --> B[API]
+    B --> C[Service]
+    C --> D[(Database)]
 
-    classDef node fill:#161b22,stroke:#30363d,color:#e6edf3,stroke-width:1px;
-    classDef accent fill:#0d419d,stroke:#58a6ff,color:#ffffff,stroke-width:1px;
-
-    class A,B,D,E node;
+    classDef default fill:#0D1117,stroke:#30363D,color:#C9D1D9;
+    classDef accent fill:#0D1117,stroke:#00D9FF,color:#00D9FF;
     class C accent;
 ```
 
-<div align="center">
-
-<sub>SEPARATION OF CONCERNS &nbsp; — &nbsp; CLEAR ABSTRACTIONS &nbsp; — &nbsp; MAINTAINABILITY</sub>
+<sub>DESIGN WITH INTENT. BUILD WITH PRECISION.</sub>
 
 </div>
 
 <br/>
 
----
+<!-- ==================== CURRENT FOCUS ==================== -->
+
+## `04` — Currently Exploring
 
 <br/>
-
-<sub>04 &nbsp; / &nbsp; DEVELOPMENT</sub>
-
-## Beyond the framework.
-
-<table>
-<tr>
-<td width="65%" valign="top">
-
-My current focus is developing a deeper understanding of the engineering principles behind modern software.
-
-- Microservices & distributed systems
-- High-level and low-level system design
-- Data structures & algorithms
-- Backend performance and scalability
-
-</td>
-<td width="35%" valign="top">
 
 ```text
-Currently exploring
-
-├── Architecture
-│   ├── HLD
-│   └── LLD
-├── Distributed Systems
-├── Problem Solving
-└── Backend Engineering
+  Backend Engineering
+  │
+  ├── Microservices Architecture
+  ├── Distributed Systems
+  ├── High-Level & Low-Level Design
+  └── Data Structures & Algorithms
 ```
 
-</td>
-</tr>
-</table>
+<br/>
+
+<!-- ==================== PHILOSOPHY ==================== -->
+
+<div align="center">
 
 <br/>
 
----
+### Think deeply. Build simply. Scale intelligently.
+
+<sub>Clean Code &nbsp; · &nbsp; Reliable Systems &nbsp; · &nbsp; Continuous Learning</sub>
+
+<br/><br/>
+
+</div>
+
+<!-- ==================== CONTACT ==================== -->
+
+## `05` — Let's Connect
+
+<div align="center">
 
 <br/>
 
-<sub>05 &nbsp; / &nbsp; CONTACT</sub>
+Interested in backend engineering, software architecture  
+and building meaningful technology.
 
-## Let's build something meaningful.
-
-I'm interested in backend engineering, challenging technical problems and opportunities to build better software.
+<br/>
 
 <a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/>
 </a>
 <a href="mailto:chetan@is-a.software">
-<img src="https://img.shields.io/badge/Get_in_touch-161B22?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
 </a>
 
 <br/><br/>
 
-<div align="center">
+<sub>ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.</sub>
 
-<sub>CHETAN SINGH SISODIYA &nbsp; © &nbsp; 2026</sub>
+<br/><br/>
 
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=130&section=footer"/>
 
 </div>
