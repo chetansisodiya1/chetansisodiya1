@@ -1,137 +1,90 @@
 
-<!-- ==================== HEADER ==================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=240&section=header&text=Chetan%20Singh%20Sisodiya&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=JAVA%20BACKEND%20DEVELOPER&descAlignY=55&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=230&section=header&text=Chetan%20Singh%20Sisodiya&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Engineer%20%2F%20Java%20Developer&descSize=17&descAlignY=58"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Engineering+the+Invisible.;Building+Systems+That+Scale.;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Microservices;Less+Complexity.+More+Reliability."/>
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/></a>
-<a href="mailto:chetan@is-a.software"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/></a>
+<sub>SOFTWARE ENGINEERING &nbsp; / &nbsp; BACKEND SYSTEMS &nbsp; / &nbsp; ARCHITECTURE</sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-00D9FF?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/STATUS-BUILDING_%26_LEARNING-00D9FF?style=flat-square&labelColor=0D1117"/>
+<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">LinkedIn</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:chetan@is-a.software">Email</a>
 
 </div>
 
-<!-- ==================== INTRO ==================== -->
+<br/>
+
+## Engineering the systems behind the experience.
+
+I'm **Chetan**, a Java Backend Developer interested in the intersection of software engineering, distributed systems and scalable architecture.
+
+I work with Java and the Spring ecosystem to build backend applications with a focus on reliability, maintainability and thoughtful design.
+
+Currently exploring how software evolves from individual services into well-designed, distributed systems.
 
 <br/>
 
-## `01` — Behind the Code
+---
 
-<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<br/>
 
-```bash
-$ whoami
-> Chetan Singh Sisodiya
+<sub>01 &nbsp; / &nbsp; EXPERTISE</sub>
 
-$ role
-> Java Backend Developer
+## My technical workspace
 
-$ interests
-> Backend Engineering
-> Distributed Systems
-> Software Architecture
-
-$ mission
-> Engineer. Optimize. Scale.
-
-$ status
-> Always learning. Always building.
-```
-
-I build the systems behind the interface — 
-the APIs, business logic, databases and 
-architecture that make applications work.
-
-**My focus is not just writing code. 
-It's understanding how systems work.**
-
-<br clear="all"/>
-
-<!-- ==================== TECH STACK ==================== -->
-
-## `02` — Engineering Arsenal
-
-<div align="center">
-
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="50%">
+<td width="32%" valign="middle">
 
-**CORE LANGUAGES**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java&theme=dark" width="65"/>
-
-<br/>
-
-`Java` · `SQL`
+<strong>Languages</strong>
 
 </td>
-<td align="center" width="50%">
+<td valign="middle">
 
-**BACKEND FRAMEWORKS**
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="40"/>
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" height="65"/>
-
-<br/>
-
-`Spring Boot` · `Hibernate`
+Java &nbsp;·&nbsp; SQL
 
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
+<td valign="middle">
 
-**DATABASE & PERSISTENCE**
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="65"/>
-
-<br/>
-
-`MySQL` · `JPA` · `ORM`
+<strong>Backend</strong>
 
 </td>
-<td align="center" width="50%">
+<td valign="middle">
 
-**BUILD & VERSION CONTROL**
+<img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" height="40"/>
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=maven,git,github&theme=dark" height="55"/>
-
-<br/>
-
-`Maven` · `Git` · `GitHub`
+Spring Boot &nbsp;·&nbsp; Spring MVC &nbsp;·&nbsp; Spring Security &nbsp;·&nbsp; JPA
 
 </td>
 </tr>
 <tr>
-<td align="center" colspan="2">
+<td valign="middle">
 
-**DEVELOPMENT ENVIRONMENT**
+<strong>Persistence</strong>
 
-<br/>
+</td>
+<td valign="middle">
 
-<img src="https://skillicons.dev/icons?i=idea,postman,vscode&theme=dark" height="60"/>
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="40"/>
 
-<br/>
+MySQL &nbsp;·&nbsp; Relational Databases
 
-`IntelliJ IDEA` · `Postman` · `VS Code`
+</td>
+</tr>
+<tr>
+<td valign="middle">
+
+<strong>Developer Tools</strong>
+
+</td>
+<td valign="middle">
+
+<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode&theme=dark" height="40"/>
 
 </td>
 </tr>
@@ -139,224 +92,164 @@ It's understanding how systems work.**
 
 <br/>
 
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F"/>
-<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F"/>
-<img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F"/>
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Microservices-0D1117?style=for-the-badge&logoColor=00D9FF"/>
+---
 
-</div>
+<br/>
 
-<!-- ==================== ARCHITECTURE ==================== -->
+<sub>02 &nbsp; / &nbsp; ENGINEERING</sub>
 
-## `03` — How I Think About Systems
-
-<div align="center">
-
-**FROM REQUEST TO RESPONSE**
-
-</div>
-
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0D1117','primaryTextColor':'#00D9FF','primaryBorderColor':'#00D9FF','lineColor':'#00D9FF','fontFamily':'monospace'}}}%%
-flowchart TD
-    A["CLIENT APPLICATION"] --> B["REST API"]
-    B --> C["SECURITY LAYER"]
-    C --> D["CONTROLLER"]
-    D --> E["SERVICE LAYER"]
-    E --> F["REPOSITORY"]
-    F --> G[("DATABASE")]
-    
-    E -.-> H["BUSINESS LOGIC"]
-    E -.-> I["MICROSERVICES"]
-
-    style A fill:#0D1117,stroke:#00D9FF
-    style G fill:#0D1117,stroke:#00D9FF
-    style E fill:#003344,stroke:#00D9FF
-```
-
-<div align="center">
-
-`Clean Architecture` • `Separation of Concerns` • `Maintainability`
-
-</div>
-
-<!-- ==================== ENGINEERING DOMAINS ==================== -->
-
-## `04` — What I Work With
+## What I build
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ API Engineering
+<sub>01 / APPLICATIONS</sub>
 
-- RESTful API development
-- Request validation
-- DTO-based architecture
-- Exception handling
-- Business logic implementation
+### Backend Systems
+
+Structured, maintainable backend applications built with Java and Spring Boot.
+
+`Business Logic` `REST APIs` `Validation`
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Backend Security
+<sub>02 / ARCHITECTURE</sub>
 
-- Spring Security
-- Authentication
-- Authorization
-- Securing API endpoints
-- Access control
+### Microservices
+
+Exploring independently deployable services, modular architecture and service communication.
+
+`Service Design` `Modularity` `Integration`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🗄️ Data Engineering
+<sub>03 / PERSISTENCE</sub>
 
-- Relational databases
-- Entity relationships
-- Hibernate & JPA
-- SQL queries
-- Data persistence
+### Data & Storage
+
+Relational data modeling, object-relational mapping and application persistence.
+
+`MySQL` `Hibernate` `Spring Data JPA`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧩 System Architecture
+<sub>04 / SECURITY</sub>
 
-- Microservices
-- Layered architecture
-- Service communication
-- Modular development
-- Scalable system design
+### Secure Applications
+
+Building an understanding of authentication, authorization and secure API design.
+
+`Spring Security` `Access Control`
 
 </td>
 </tr>
 </table>
 
-<!-- ==================== LEARNING ==================== -->
+<br/>
 
-## `05` — The Upgrade Protocol
+---
 
-<div align="center">
+<br/>
 
-**CURRENT LEARNING PATH**
+<sub>03 &nbsp; / &nbsp; ARCHITECTURE</sub>
 
-</div>
+## From an idea to a system.
+
+A simplified view of the layered backend architecture I work with.
 
 ```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0D1117','primaryTextColor':'#00D9FF','primaryBorderColor':'#00D9FF','lineColor':'#00D9FF'}}}%%
+%%{init: {"theme": "neutral", "themeVariables": {"fontFamily": "monospace", "fontSize": "12px"}}}%%
 flowchart LR
-    A["Java"] --> B["Spring Boot"]
-    B --> C["Microservices"]
-    C --> D["Distributed Systems"]
-    D --> E["System Design"]
+    A["Client"] --> B["API Layer"]
+    B --> C["Service Layer"]
+    C --> D["Data Layer"]
+    D --> E[("Database")]
+
+    classDef node fill:#161b22,stroke:#30363d,color:#e6edf3,stroke-width:1px;
+    classDef accent fill:#0d419d,stroke:#58a6ff,color:#ffffff,stroke-width:1px;
+
+    class A,B,D,E node;
+    class C accent;
 ```
-
-```yaml
-developer:
-  name: Chetan Singh Sisodiya
-  specialization: Backend Engineering
-
-current_focus:
-  - Microservices Architecture
-  - Distributed Systems
-  - High-Level Design
-  - Low-Level Design
-  - Data Structures & Algorithms
-
-engineering_principles:
-  - Keep it simple
-  - Design for maintainability
-  - Understand before implementing
-  - Learn continuously
-
-mindset: "Better than yesterday."
-```
-
-<!-- ==================== PHILOSOPHY ==================== -->
-
-## `06` — Beyond Syntax
 
 <div align="center">
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1500&color=00D9FF&center=true&vCenter=true&width=750&lines=Code+is+temporary.+Architecture+matters.;Simplicity+is+an+engineering+skill.;Build+with+purpose.+Learn+without+limits."/>
-
-<br/>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 01
-
-**THINK**
-
-Understand the problem.
-
-</td>
-<td align="center" width="33%">
-
-### 02
-
-**DESIGN**
-
-Engineer the solution.
-
-</td>
-<td align="center" width="33%">
-
-### 03
-
-**BUILD**
-
-Make it reliable.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-> The goal isn't to write more code.
-> The goal is to build better systems.
+<sub>SEPARATION OF CONCERNS &nbsp; — &nbsp; CLEAR ABSTRACTIONS &nbsp; — &nbsp; MAINTAINABILITY</sub>
 
 </div>
 
-<!-- ==================== CONTACT ==================== -->
+<br/>
 
-## `07` — Establish Connection
+---
 
-<div align="center">
+<br/>
+
+<sub>04 &nbsp; / &nbsp; DEVELOPMENT</sub>
+
+## Beyond the framework.
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+My current focus is developing a deeper understanding of the engineering principles behind modern software.
+
+- Microservices & distributed systems
+- High-level and low-level system design
+- Data structures & algorithms
+- Backend performance and scalability
+
+</td>
+<td width="35%" valign="top">
 
 ```text
-┌─────────────────────────────────────┐
-│                                     │
-│   CONNECTION STATUS: AVAILABLE      │
-│   PROTOCOL: COLLABORATION           │
-│   RESPONSE: LET'S BUILD SOMETHING   │
-│                                     │
-└─────────────────────────────────────┘
+Currently exploring
+
+├── Architecture
+│   ├── HLD
+│   └── LLD
+├── Distributed Systems
+├── Problem Solving
+└── Backend Engineering
 ```
 
-<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+</td>
+</tr>
+</table>
 
+<br/>
+
+---
+
+<br/>
+
+<sub>05 &nbsp; / &nbsp; CONTACT</sub>
+
+## Let's build something meaningful.
+
+I'm interested in backend engineering, challenging technical problems and opportunities to build better software.
+
+<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">
+<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 <a href="mailto:chetan@is-a.software">
-<img src="https://img.shields.io/badge/SEND_AN_EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Get_in_touch-161B22?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<sub>ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.</sub>
+<div align="center">
+
+<sub>CHETAN SINGH SISODIYA &nbsp; © &nbsp; 2026</sub>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=130&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A66C2,100:00D9FF&height=110&section=footer"/>
 
 </div>
