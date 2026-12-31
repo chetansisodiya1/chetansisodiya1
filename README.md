@@ -1,112 +1,45 @@
-<div align="center">
+<img align="right" width="72" src="https://api.iconify.design/line-md/coffee-twotone-loop.svg?color=%235B8AC4" alt=""/>
+
+# Hey, I'm Chetan Singh Sisodiya.
+
+**Java Full Stack Developer** &nbsp; · &nbsp; India
+
+I build web applications with a focus on backend engineering and software architecture. I enjoy understanding what happens between a click in the browser and a change in the database.
+
+I like clean interfaces, well-designed APIs and code that's easy to come back to.
+
+<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="mailto:chetan@is-a.software">chetan@is-a.software ↗</a>
 
 <br>
 
-<samp>JAVA FULL STACK DEVELOPER &nbsp; / &nbsp; INDIA</samp>
+### What I do
 
-# Chetan Singh Sisodiya
+<img src="https://api.iconify.design/ph/code-duotone.svg?color=%235B8AC4" width="21" align="middle" alt=""/> &nbsp; **Backend** — REST APIs, business logic and services with Java and Spring Boot.
 
-I build developer tools, backend systems and web applications.  
-Lately, I've been working on what happens after you click <kbd>Claim a subdomain</kbd> or <kbd>Sign in</kbd>.
+<img src="https://api.iconify.design/ph/fingerprint-duotone.svg?color=%235B8AC4" width="21" align="middle" alt=""/> &nbsp; **Authentication** — Spring Security, OAuth 2.0, single sign-on and access control.
 
-<br>
+<img src="https://api.iconify.design/ph/database-duotone.svg?color=%235B8AC4" width="21" align="middle" alt=""/> &nbsp; **Databases** — Relational data modeling, SQL, PostgreSQL, MySQL and Hibernate.
 
-<a href="https://www.linkedin.com/in/chetan-singh-sisodiya-0584923a0/">LinkedIn ↗</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:chetan@is-a.software">Email ↗</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/chetansisodiya1?tab=repositories">Repositories ↗</a>
+<img src="https://api.iconify.design/ph/browsers-duotone.svg?color=%235B8AC4" width="21" align="middle" alt=""/> &nbsp; **Frontend** — Responsive interfaces and dashboards with React, Next.js and TypeScript.
 
-<br>
-<br>
-
-</div>
-
-### Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<sub><samp>01 &nbsp; / &nbsp; OPEN SOURCE</samp></sub>
-
-### [is-a.software ↗](https://is-a.software)
-
-Free subdomains for developers. Give your project a home on the web and manage its DNS records from one dashboard.
+<img src="https://api.iconify.design/ph/git-branch-duotone.svg?color=%235B8AC4" width="21" align="middle" alt=""/> &nbsp; **Development** — Version control, API testing and containerization with Git, Postman and Docker.
 
 <br>
 
-<sub>Java &nbsp; · &nbsp; Spring Boot &nbsp; · &nbsp; PostgreSQL &nbsp; · &nbsp; Next.js</sub>
+### Beyond the stack
 
-<br>
+I'm particularly interested in how software behaves as it grows. How services communicate, how systems recover from failures, and how good design keeps complexity manageable.
 
-[Source](https://github.com/is-a-software/is-a-software) &nbsp; · &nbsp; [Architecture](https://github.com/is-a-software/is-a-software/blob/HEAD/ARCHITECTURE.md)
-
-</td>
-<td width="50%" valign="top">
-
-<sub><samp>02 &nbsp; / &nbsp; IN DEVELOPMENT</samp></sub>
-
-### Chetqn Auth
-
-One account for multiple applications. A single sign-on service with social login, two-step verification and session management.
-
-<br>
-
-<sub>Java &nbsp; · &nbsp; Spring Security &nbsp; · &nbsp; MySQL &nbsp; · &nbsp; React</sub>
-
-<br>
-
-<sub>OAuth 2.0 &nbsp; · &nbsp; OpenID Connect</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-### Toolkit
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,nextjs,postgres,mysql,docker,kafka,git&theme=dark&perline=10" width="440" alt="Java, Spring, Hibernate, React, Next.js, PostgreSQL, MySQL, Docker, Kafka and Git"/>
-</p>
-
-<details>
-<summary><samp>View full stack</samp></summary>
-
-<br>
-
-| | Technologies |
-|:---|:---|
-| **Backend** | Java, Spring Boot, Spring Security, Hibernate, JPA |
-| **Frontend** | React, Next.js, TypeScript |
-| **Database** | PostgreSQL, MySQL |
-| **Infrastructure** | Docker, Apache Kafka, Linux |
-| **Tools** | Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code |
-
-</details>
-
-<br>
-
-### Currently
-
-- Building authentication infrastructure and developer tools.
-- Exploring distributed systems and event-driven architecture.
-- Studying system design, data structures and algorithms.
+Currently diving deeper into **distributed systems**, **event-driven architecture**, **Apache Kafka** and **system design**, while sharpening my problem-solving skills through DSA.
 
 <br>
 
 ---
 
-<div align="center">
+<p align="center">
+  <samp>Open to opportunities &nbsp;·&nbsp; Collaborations &nbsp;·&nbsp; Engineering conversations</samp>
+</p>
 
-<br>
-
-**Open to opportunities and collaborations.**
-
-<a href="mailto:chetan@is-a.software"><samp>chetan@is-a.software ↗</samp></a>
-
-<br>
-<br>
-
-</div>
+<p align="center">
+  <a href="mailto:chetan@is-a.software"><strong>Get in touch ↗</strong></a>
+</p>
