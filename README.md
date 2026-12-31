@@ -3,7 +3,7 @@
   <sub><samp>JAVA FULL STACK DEVELOPER &nbsp; / &nbsp; INDIA</samp></sub>
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Kode+Mono&weight=700&size=42&duration=1&pause=0&color=DCEAFB&center=true&vCenter=true&repeat=false&width=610&height=76&lines=Heyy,+Chetan+Singh+here">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Kode+Mono&weight=700&size=42&duration=1&pause=0&color=DCEAFB&center=true&vCenter=true&repeat=false&width=610&height=76&lines=Chetan+Singh+Sisodiya">
     <img src="https://readme-typing-svg.demolab.com?font=Kode+Mono&weight=700&size=42&duration=1&pause=0&color=152943&center=true&vCenter=true&repeat=false&width=610&height=76&lines=Chetan+Singh+Sisodiya" width="480" alt="Chetan Singh Sisodiya">
   </picture>
   <p>
